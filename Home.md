@@ -4,3 +4,4 @@ Here I write ideas and new features.
 * Calculate methods exec time. Think about @Loguno.Wrap for classes and methods.
 * Think about @Loguno.Watch, @Loguno.Catch
 * custom configuration files can be placed in the packages. Once a class is processed scan the packages upward and collect loguno.properties files.  
+* log a context, e.g. variables state in method, something from ThreadLocal. Context logging must be adjustable, e.g by different Strategies.
