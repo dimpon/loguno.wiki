@@ -7,3 +7,4 @@ Here I write ideas and new features.
 * log a context, e.g. variables state in method, something from ThreadLocal. Context logging must be adjustable, e.g by different Strategies.
 
 Need to think how to provide dependencies to logging library automatically.
+Evolution of logo. The first logo is naive, then, better and better. 5 variants. 
