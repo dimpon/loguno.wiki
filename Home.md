@@ -5,6 +5,7 @@ Here I write ideas and new features.
 * Think about @Loguno.Watch, @Loguno.Catch
 * custom configuration files can be placed in the packages. Once a class is processed scan the packages upward and collect loguno.properties files.  
 * log a context, e.g. variables state in method, something from ThreadLocal. Context logging must be adjustable, e.g by different Strategies.
+* SpEL support
 
 Need to think how to provide dependencies to logging library automatically.
 Evolution of logo. The first logo is naive, then, better and better. 5 variants. 
