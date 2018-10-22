@@ -11,3 +11,5 @@ Need to think how to provide dependencies to logging library automatically.
 Evolution of logo. The first logo is naive, then, better and better. 5 variants. 
 
 Allow user to build own annotation, annotate with @Loguno and gets all benefits. A kind of inheritance )))
+
+https://gist.github.com/PurpleBooth/109311bb0361f32d87a2
