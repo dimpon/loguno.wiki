@@ -1,3 +1,10 @@
+The 0.0.3 release scope
+* cascade config files
+* remove reflection lib
+* change visitor 
+* support lombok onMethod
+
+
 Here I write ideas and new features.
 * ~~Lazy initialization of Loggers~~
 * Passwords and sensitive information obfuscating
