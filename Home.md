@@ -1,3 +1,18 @@
+## At first, when this lib can be useful. 
+
+* Don't want to have dependencies in realtime, overhead in realtime due to proxies, frameworks etc.
+* Want to reduce runtime work as much as possible, prepare everything in compile time;
+* You want to have possibility to switch to the next logging framework, or build you code without logging at all, or leave only INFO and ERROR commands without codechanges;
+* You want to have a standard (but in same time flexible configured) logging messages;
+* You want to have lazy loggers (created only when them really needed);
+* You want to implement own logger and inject in in compile time; (coming)
+* You want to log context when it needed -MDC (Mapped Diagnostic Context); (coming)
+* Be compatible with others tools, like Lombok, Dagger2 etc; (coming)
+* To have configurable strategies for logging collections; (coming)
+* To use condition for managing the logging logic; 
+
+
+
 The 0.0.3 release scope
 * cascade config files
 * remove reflection lib
@@ -10,7 +25,7 @@ Here I write ideas and new features.
 * Passwords and sensitive information obfuscating
 * Calculate methods exec time. Think about @Loguno.Wrap for classes and methods.
 * Think about @Loguno.Watch, @Loguno.Catch
-* custom configuration files can be placed in the packages. Once a class is processed scan the packages upward and collect loguno.properties files.  
+* ~~custom configuration files can be placed in the packages. Once a class is processed scan the packages upward and collect loguno.properties files.~~  
 * log a context, e.g. variables state in method, something from ThreadLocal. Context logging must be adjustable, e.g by different Strategies.
 * SpEL support
 * Deign extention for developers. Allow them easy to create own logger.
