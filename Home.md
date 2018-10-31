@@ -1,24 +1,26 @@
 ## At first, when this lib can be useful. 
 
-* Don't want to have dependencies in realtime, overhead in realtime due to proxies, frameworks etc.
-* Want to reduce runtime work as much as possible, prepare everything in compile time;
-* You want to have possibility to switch to the next logging framework, or build you code without logging at all, or leave only INFO and ERROR commands without codechanges;
-* You want to have a standard (but in same time flexible configured) logging messages;
-* You want to have lazy loggers (created only when them really needed);
-* You want to implement own logger and inject in in compile time; (coming)
-* You want to log context when it needed -MDC (Mapped Diagnostic Context); (coming)
+* Have dependencies in realtime, overhead in realtime due to proxies, frameworks etc.
+* Reduce runtime work as much as possible, prepare everything in compile time;
+* Have possibility to switch to the next logging framework, or build you code without logging at all, or leave only INFO and ERROR commands without codechanges;
+* Have a standard (but in same time flexible configured) logging messages;
+* Have lazy loggers (created only when them really needed);
+* Implement own logger and messages and inject it in compile time; (coming)
+* Log context when it needed -MDC (Mapped Diagnostic Context); (coming)
 * Be compatible with others tools, like Lombok, Dagger2 etc; (coming)
-* To have configurable strategies for logging collections; (coming)
-* To use condition for managing the logging logic; 
+* Have configurable strategies for logging collections; (coming)
+* Use condition for managing the logging logic; (coming)
 
 
 
-The 0.0.3 release scope
+### The 0.0.3 release scope
 * cascade config files
 * remove reflection lib
 * change visitor 
 * support lombok onMethod
 
+
+////////////////////////////////////////////////////
 
 Here I write ideas and new features.
 * ~~Lazy initialization of Loggers~~
