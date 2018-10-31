@@ -1,5 +1,6 @@
 ## * Add dependency
-The first thing you have to do add dependency to your project:
+The first thing you have to do add dependency to your project.
+Maven.
 ```xml
 <dependency>
   <groupId>org.loguno</groupId>
@@ -8,7 +9,7 @@ The first thing you have to do add dependency to your project:
   <scope>provided</scope>
 </dependency>
 ```
-or
+Gradle
 ```xml
 dependencies {
     compileOnly 'org.loguno:loguno-processor:0.0.2'
