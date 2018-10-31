@@ -39,7 +39,7 @@ public void sayMiau(String cat) {
 By default messages in methods have info level. So here ```@Loguno``` equals to ```@Loguno.INFO```. The code after compilation:
 ```java
 public void sayMiau(String cat) {
-        LOGGER.info("org.loguno.test.HelloKitty.sayMiau Method is called. Parameter {}={}", "cat", cat);
+   LOGGER.info("org.loguno.test.HelloKitty.sayMiau Method is called. Parameter {}={}", "cat", cat);
 }
 ```
 That is default message. It contains class and method name. 
