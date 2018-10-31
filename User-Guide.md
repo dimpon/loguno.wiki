@@ -51,7 +51,7 @@ So, the parameters are also are logged. You can write your own message, in the a
 @Loguno.DEBUG("just debug with 1 params, can be used for local variable {}={}")
 @Loguno.ERROR("just error with 1 params, can be used for local variable {}={}")
 ``` 
-Try to build the code below and see result .class file:
+Build the code below and see result .class file:
 ```java
 @Loguno.INFO
 public void pussyCat(@Loguno.DEBUG String name, @Loguno.DEBUG("a cat must have {}={}") int legs, Data dateOfBirth, int livesAreLeft) {
