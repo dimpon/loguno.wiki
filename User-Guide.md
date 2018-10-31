@@ -31,18 +31,33 @@ public class HelloKitty {
     private static final Logger LOGGER = LazyLoggerFactorySlf4j.getLogger(HelloKitty.class);
 ```
 ## Create logging messages
-### Methods and constructors
+### Methods, constructors and local variables
 ```java
 @Loguno
-public String sayHello() {
-    return "hello";
-}
+public void sayMiau(String cat) {
 ```
 By default messages in methods have info level. So here ```@Loguno``` equals to ```@Loguno.INFO```. The code after compilation:
 ```java
-public String sayHello() {
-   LOGGER.info("org.loguno.test.HelloKitty.sayHello Method is called. ");
-   return "hello";
+public void sayMiau(String cat) {
+        LOGGER.info("org.loguno.test.HelloKitty.sayMiau Method is called. Parameter {}={}", "cat", cat);
 }
 ```
-That is default message. It contains the class and method name.
+That is default message. It contains class and method name. 
+So, the parameters are also are logged. You can write your own message, in the annotation and use the one on 5 logging level:
+```java
+@Loguno.INFO("just info without params")
+@Loguno.WARN("just warn with 1 params {}={}")
+@Loguno.TRACE("just trace with n params, used for methods [{}={}]")
+@Loguno.DEBUG("just debug with 1 params, can be used for local variable {}={}")
+@Loguno.ERROR("just error with 1 params, can be used for local variable {}={}")
+``` 
+Try to build the code below and see result .class file:
+```java
+@Loguno.INFO
+public void pussyCat(@Loguno.DEBUG String name, @Loguno.DEBUG("a cat must have {}={}") int legs, Data dateOfBirth, int livesAreLeft) {
+@Loguno.TRACE("Kitty's private data {}={}")
+String all = Stream.of(name, legs, dateOfBirth, livesAreLeft)
+	.map(Object::toString)
+	.collect(Collectors.joining("|"));
+}
+```
