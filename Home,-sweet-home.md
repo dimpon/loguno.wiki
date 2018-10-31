@@ -10,7 +10,7 @@
 * Have configurable strategies for logging collections in human readable way; (coming)
 * Use condition for managing the logging logic; (coming)
 
-## [[User guide|User guide]]
+## [[User Guide|User guide]]
 
 
 
