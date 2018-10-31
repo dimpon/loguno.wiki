@@ -11,7 +11,7 @@ Maven
 </dependency>
 ```
 Gradle
-```xml
+```groovy
 dependencies {
     compileOnly 'org.loguno:loguno-processor:0.0.2'
 }
