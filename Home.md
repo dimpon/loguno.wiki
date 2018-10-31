@@ -11,6 +11,8 @@
 * Have configurable strategies for logging collections; (coming)
 * Use condition for managing the logging logic; (coming)
 
+[[User Guide|UserGuide]]
+
 
 
 ### The 0.0.3 release scope
