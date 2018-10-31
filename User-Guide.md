@@ -1,6 +1,7 @@
 ## Add dependency
 The first thing you have to do add dependency to your project.
-Maven.
+
+Maven
 ```xml
 <dependency>
   <groupId>org.loguno</groupId>
@@ -29,3 +30,19 @@ creates:
 public class HelloKitty {
     private static final Logger LOGGER = LazyLoggerFactorySlf4j.getLogger(HelloKitty.class);
 ```
+## Create logging messages
+### Methods and constructors
+```java
+@Loguno
+public String sayHello() {
+    return "hello";
+}
+```
+By default the messages in methods have info level. So here ```@Loguno``` equals to ```@Loguno.INFO```. The code after compilation:
+```java
+public String sayHello() {
+   LOGGER.info("org.loguno.test.HelloKitty.sayHello Method is called. ");
+   return "hello";
+}
+```
+That is default message. It contains the class and method name.
