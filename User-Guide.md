@@ -38,7 +38,7 @@ public String sayHello() {
     return "hello";
 }
 ```
-By default the messages in methods have info level. So here ```@Loguno``` equals to ```@Loguno.INFO```. The code after compilation:
+By default messages in methods have info level. So here ```@Loguno``` equals to ```@Loguno.INFO```. The code after compilation:
 ```java
 public String sayHello() {
    LOGGER.info("org.loguno.test.HelloKitty.sayHello Method is called. ");
