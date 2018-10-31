@@ -15,7 +15,7 @@ dependencies {
     compileOnly 'org.loguno:loguno-processor:0.0.2'
 }
 ```
-Then, add dependency for logging framework, cause Loguno only injects logging commands, but you must provide logger yourself. Now it is Slf4j.
+Then, add dependency for logging framework, cause Loguno only injects logging commands, but you must provide logger yourself. Now it is [[Slf4j|https://www.slf4j.org/manual.html]].
 
 ## Create logger
 Just put the annotation `@Loguno.Logger` on the class.
