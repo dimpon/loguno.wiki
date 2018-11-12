@@ -15,7 +15,13 @@
 
 
 ### The 0.0.3 release scope
-* cascade config files
-* remove reflection lib
-* change visitor 
-* support lombok onMethod
+* Cascade config files. Now you can put loguno.properties to the package and settings apply to the classes in this package and below.  
+* Remove reflection lib. It slow down start time and rise issue in Java 9.
+* Change visitor. Low level visitor visits all JCTree elements. 
+* Support lombok onMethod. Now the following construction works:
+```java
+@lombok.NoArgsConstructor(onConstructor_ = @Loguno)
+@lombok.Getter(onMethod_ = {@Loguno, @Loguno.TRACE})
+@lombok.Setter(onMethod_ = {@Loguno, @Loguno.TRACE})
+public class Makaka extends Animal {
+```
