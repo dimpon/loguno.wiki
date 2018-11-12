@@ -55,6 +55,7 @@ Build the code below and see result .class file:
 ```java
 @Loguno.INFO
 public void pussyCat(@Loguno.DEBUG String name, @Loguno.DEBUG("a cat must have {}={}") int legs, Data dateOfBirth, int livesAreLeft) {
+
 @Loguno.TRACE("Kitty's private data {}={}")
 String all = Stream.of(name, legs, dateOfBirth, livesAreLeft)
 	.map(Object::toString)
